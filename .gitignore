@@ -1,0 +1,33 @@
+# Created by Android Studio
+
+# Local properties
+local.properties
+
+# Log Files
+*.log
+
+# Built application files
+*.apk
+*.aab
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Built results
+/build/
+
+# IDE files
+.idea/
+.gradle/
+*.iml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (if you use them)
+google-services.json
+
+# Caching files
+.DS_Store

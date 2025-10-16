@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#040404"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/scrntxt"
+        android:layout_width="370dp"
+        android:layout_height="90dp"
+        android:background="#000000"
+        android:gravity="center|end"
+        android:text="0"
+        android:textColor="#FDFDFD"
+        android:textSize="60sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/gridLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:layout_editor_absoluteY="229dp" />
+
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:columnCount="4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/button16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="("
+            tools:layout_editor_absoluteX="75dp"
+            tools:layout_editor_absoluteY="331dp" />
+
+        <Button
+            android:id="@+id/button17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text=")"
+            tools:layout_editor_absoluteX="170dp"
+            tools:layout_editor_absoluteY="485dp" />
+
+        <Button
+            android:id="@+id/button18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="x^2"
+            tools:layout_editor_absoluteX="117dp"
+            tools:layout_editor_absoluteY="459dp" />
+
+        <Button
+            android:id="@+id/button19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="log"
+            tools:layout_editor_absoluteX="54dp"
+            tools:layout_editor_absoluteY="348dp" />
+
+        <Button
+            android:id="@+id/button20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="sin"
+            tools:layout_editor_absoluteX="66dp"
+            tools:layout_editor_absoluteY="421dp" />
+
+        <Button
+            android:id="@+id/button21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="cos"
+            tools:layout_editor_absoluteX="80dp"
+            tools:layout_editor_absoluteY="419dp" />
+
+        <Button
+            android:id="@+id/button22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="tan"
+            tools:layout_editor_absoluteX="189dp"
+            tools:layout_editor_absoluteY="412dp" />
+
+        <Button
+            android:id="@+id/button23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="sinh"
+            tools:layout_editor_absoluteX="280dp"
+            tools:layout_editor_absoluteY="427dp" />
+
+        <Button
+            android:id="@+id/button24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="cosh"
+            tools:layout_editor_absoluteX="127dp"
+            tools:layout_editor_absoluteY="540dp" />
+
+        <Button
+            android:id="@+id/button25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="tanh"
+            tools:layout_editor_absoluteX="220dp"
+            tools:layout_editor_absoluteY="522dp" />
+
+        <Button
+            android:id="@+id/button26"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="rand"
+            tools:layout_editor_absoluteX="66dp"
+            tools:layout_editor_absoluteY="485dp" />
+
+        <Button
+            android:id="@+id/button27"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="Rad"
+            tools:layout_editor_absoluteX="146dp"
+            tools:layout_editor_absoluteY="460dp" />
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="\(\Pi \)"
+            tools:layout_editor_absoluteX="32dp"
+            tools:layout_editor_absoluteY="376dp" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#929292"
+            android:text="%"
+            tools:layout_editor_absoluteX="137dp"
+            tools:layout_editor_absoluteY="455dp" />
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#929292"
+            android:text="AC"
+            tools:layout_editor_absoluteX="56dp"
+            tools:layout_editor_absoluteY="536dp" />
+
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#929292"
+            android:text="del"
+            tools:layout_editor_absoluteX="213dp"
+            tools:layout_editor_absoluteY="511dp" />
+
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="7"
+            tools:layout_editor_absoluteX="32dp"
+            tools:layout_editor_absoluteY="450dp" />
+
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="8"
+            tools:layout_editor_absoluteX="127dp"
+            tools:layout_editor_absoluteY="458dp" />
+
+        <Button
+            android:id="@+id/button8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="9"
+            tools:layout_editor_absoluteX="225dp"
+            tools:layout_editor_absoluteY="456dp" />
+
+        <Button
+            android:id="@+id/button9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF9800"
+            android:text="\(\div \)"
+            tools:layout_editor_absoluteX="327dp"
+            tools:layout_editor_absoluteY="452dp" />
+
+        <Button
+            android:id="@+id/button10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="4"
+            tools:layout_editor_absoluteX="28dp"
+            tools:layout_editor_absoluteY="515dp" />
+
+        <Button
+            android:id="@+id/button11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="5"
+            tools:layout_editor_absoluteX="126dp"
+            tools:layout_editor_absoluteY="514dp" />
+
+        <Button
+            android:id="@+id/button12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="6"
+            tools:layout_editor_absoluteX="241dp"
+            tools:layout_editor_absoluteY="522dp" />
+
+        <Button
+            android:id="@+id/button13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF9800"
+            android:text="(mul)"
+            tools:layout_editor_absoluteX="321dp"
+            tools:layout_editor_absoluteY="501dp" />
+
+        <Button
+            android:id="@+id/button14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="1"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="580dp" />
+
+        <Button
+            android:id="@+id/button15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="2"
+            tools:layout_editor_absoluteX="124dp"
+            tools:layout_editor_absoluteY="571dp" />
+
+        <Button
+            android:id="@+id/button28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="3"
+            tools:layout_editor_absoluteX="213dp"
+            tools:layout_editor_absoluteY="566dp" />
+
+        <Button
+            android:id="@+id/button29"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF9800"
+            android:text="-"
+            tools:layout_editor_absoluteX="328dp"
+            tools:layout_editor_absoluteY="571dp" />
+
+        <Button
+            android:id="@+id/button30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="."
+            tools:layout_editor_absoluteX="13dp"
+            tools:layout_editor_absoluteY="592dp" />
+
+        <Button
+            android:id="@+id/button31"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="0"
+            tools:layout_editor_absoluteX="152dp"
+            tools:layout_editor_absoluteY="591dp" />
+
+        <Button
+            android:id="@+id/button32"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#4B4949"
+            android:text="="
+            tools:layout_editor_absoluteX="267dp"
+            tools:layout_editor_absoluteY="618dp" />
+
+        <Button
+            android:id="@+id/button33"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF9800"
+            android:text="+"
+            tools:layout_editor_absoluteX="172dp"
+            tools:layout_editor_absoluteY="664dp" />
+
+    </GridLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
